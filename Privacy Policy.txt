@@ -1,0 +1,9 @@
+Privacy Policy – D&D Beyond Rest Reminder
+
+This extension does not collect, store, or transmit any personal information.
+All functionality runs entirely in the user’s browser and only on pages within dndbeyond.com.
+No data is sent to external servers.
+
+The extension’s sole purpose is to display reminders for certain D&D 2024 features when a Short Rest or Long Rest is taken on D&D Beyond.
+
+If you have any questions about this policy, please contact cavernsanddemons@gmail.com
